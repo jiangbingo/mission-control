@@ -2,6 +2,14 @@
 
 A real-time monitoring dashboard for OpenClaw AI agents built with Next.js 14, TypeScript, Tailwind CSS, and shadcn/ui.
 
+![Dashboard Screenshot](./public/dashboard.png)
+
+## 🚀 Live Demo
+
+**[https://mission-control-plum-two-45.vercel.app](https://mission-control-plum-two-45.vercel.app)**
+
+> ⚠️ Note: The cloud deployment connects to a local Gateway (127.0.0.1:18789). For full functionality, use locally or expose your Gateway via ngrok.
+
 ## Features
 
 ### Core Components
